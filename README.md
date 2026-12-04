@@ -110,5 +110,4 @@ translations are included in `languages/`. The JavaScript translation map in
 Licensed under the [GNU General Public License v3.0 or later](https://www.gnu.org/licenses/gpl-3.0.html).
 See [LICENSE](LICENSE) and [third-party notices](THIRD-PARTY-NOTICES.md).
 
-Developed by the [Benjamin Klemencic](https://github.com/thenickless),
-Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU).
+Developed by the [Benjamin Klemencic](https://github.com/thenickless)
